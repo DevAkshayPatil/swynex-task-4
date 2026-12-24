@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,ACCEPTED,ACCEPTED,PASS,validation-checks.txt
+T02,Missing or empty input,REJECTED: Empty input,REJECTED: Empty input,PASS,validation-checks.txt
+T03,Constraint violation,REJECTED,REJECTED: invalid request,PASS,validation-checks.txt

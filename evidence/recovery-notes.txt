@@ -1,0 +1,4 @@
+- Expected: Restore the missing working file from backup with 24 records and an identical hash.
+- Observed: The working file exists, both hashes match, and the record count is 24.
+- Status: PASS
+- Evidence: recovery-verification.png

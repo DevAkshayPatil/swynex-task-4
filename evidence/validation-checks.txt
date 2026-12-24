@@ -1,0 +1,3 @@
+T01 Normal: ACCEPTED
+T02 Empty: REJECTED: Empty input
+T03 Invalid: REJECTED: invalid requests
