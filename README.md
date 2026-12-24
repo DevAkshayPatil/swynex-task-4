@@ -1,6 +1,6 @@
 # Task 4 – CSV Data Validation, Backup and Recovery
 
-## Internship at Swyntex
+## Internship at Swynex
 
 This project demonstrates how to validate CSV data, manage backups, restore working files, and document recovery procedures using PowerShell.
 
